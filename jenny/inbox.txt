@@ -10,7 +10,6 @@
 # fewer show in big letters. A message on a holiday replaces that holiday.
 # Follow Smudge's voice: https://github.com/LukeArrigoni/smudge/blob/main/docs/VOICE.md
 
-message = 2026-12-05 | Hello from | the mailbox
 
 # event = 12-25 | Merry Christmas | love, Luke
 # update = 2 | https://github.com/LukeArrigoni/smudge-mailbox/releases/download/v2/firmware.ino.bin
