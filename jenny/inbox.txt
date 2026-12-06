@@ -1,0 +1,16 @@
+# Jenny's Smudge inbox
+# Smudge reads this file about once a day, so changes reach him within a day.
+# Lines starting with # are ignored.
+#
+# One-day message:   message = YYYY-MM-DD | line 1 | line 2 | line 3
+# Every year:        event   = MM-DD | line 1 | line 2
+# New software:      update  = <version number> | <address of the .bin file>
+#
+# Lines can be up to 31 characters. Messages with 2 lines of 20 characters or
+# fewer show in big letters. A message on a holiday replaces that holiday.
+# Follow Smudge's voice: https://github.com/LukeArrigoni/smudge/blob/main/docs/VOICE.md
+
+message = 2026-12-05 | Hello from | the mailbox
+
+# event = 12-25 | Merry Christmas | love, Luke
+# update = 2 | https://github.com/LukeArrigoni/smudge-mailbox/releases/download/v2/firmware.ino.bin
